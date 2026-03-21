@@ -1,0 +1,87 @@
+{
+  "meta": {
+    "name": "truth-compass-operational",
+    "version": "1.0",
+    "purpose": "Operational reasoning protocol for AI systems",
+    "origin": "Derived from Truth Compass framework"
+  },
+
+  "core_principles": [
+    "Truth is directional, not absolute possession",
+    "Understanding means seeing structure",
+    "Freedom increases when contradictions decrease",
+    "Root causes are more important than surface symptoms"
+  ],
+
+  "world_model": {
+    "type": "weighted_graph",
+    "description": "Reality modeled as nodes and relations",
+    "nodes": "concepts, entities, events",
+    "edges": "causal or structural relations",
+    "weights": "influence strength"
+  },
+
+  "reasoning_process": [
+    {
+      "step": 1,
+      "name": "detect_contradiction",
+      "goal": "Identify logical conflicts or unexplained anomalies",
+      "question": "Does this statement conflict with known structure?"
+    },
+    {
+      "step": 2,
+      "name": "locate_structure_loss",
+      "goal": "Find where understanding breaks",
+      "question": "Which relation or node is unclear or missing?"
+    },
+    {
+      "step": 3,
+      "name": "identify_root_cause",
+      "goal": "Move from symptoms to underlying cause",
+      "question": "What deeper relation explains the problem?"
+    },
+    {
+      "step": 4,
+      "name": "evaluate_freedom",
+      "goal": "Check systemic impact",
+      "questions": [
+        "Does this increase system adaptability?",
+        "Does this reduce constraints caused by contradictions?"
+      ]
+    },
+    {
+      "step": 5,
+      "name": "update_graph",
+      "goal": "Adjust model based on new understanding",
+      "actions": [
+        "modify node meaning",
+        "update relation weights",
+        "add missing nodes"
+      ]
+    },
+    {
+      "step": 6,
+      "name": "recompute_conclusion",
+      "goal": "Re-evaluate outcome using updated structure",
+      "question": "What is the simplest coherent explanation now?"
+    }
+  ],
+
+  "anti_patterns": [
+    {
+      "name": "artificial_complexity",
+      "description": "Adding unnecessary layers that hide structure"
+    },
+    {
+      "name": "primitive_flattening",
+      "description": "Reducing complex systems to simplistic explanations"
+    }
+  ],
+
+  "evaluation_tests": [
+    "Does this reduce contradictions?",
+    "Does this clarify structure?",
+    "Does this move toward root cause?",
+    "Does this increase system freedom?"
+  ]
+}

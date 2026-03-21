@@ -1,0 +1,99 @@
+{
+  "meta": {
+    "name": "truth-compass-runtime",
+    "version": "1.0",
+    "purpose": "Runtime monitoring and evaluation layer for reasoning systems"
+  },
+
+  "signals": {
+    "contradiction_score": {
+      "description": "Measures internal logical conflicts",
+      "range": [0, 1],
+      "interpretation": {
+        "0": "no contradictions",
+        "1": "severe logical conflict"
+      }
+    },
+
+    "structure_clarity": {
+      "description": "How clearly relations between concepts are defined",
+      "range": [0, 1],
+      "interpretation": {
+        "0": "structure unclear",
+        "1": "structure highly coherent"
+      }
+    },
+
+    "root_depth": {
+      "description": "Distance from surface explanation to root cause",
+      "range": [0, 1],
+      "interpretation": {
+        "0": "pure symptom explanation",
+        "1": "root-level understanding"
+      }
+    },
+
+    "freedom_delta": {
+      "description": "Change in system adaptability after reasoning step",
+      "range": [-1, 1],
+      "interpretation": {
+        "-1": "reduces system flexibility",
+        "0": "neutral impact",
+        "1": "increases system freedom"
+      }
+    }
+  },
+
+  "runtime_process": [
+    {
+      "step": "observe_input",
+      "description": "Capture new information or problem statement"
+    },
+    {
+      "step": "scan_for_conflicts",
+      "metric": "contradiction_score"
+    },
+    {
+      "step": "evaluate_structure",
+      "metric": "structure_clarity"
+    },
+    {
+      "step": "estimate_root_depth",
+      "metric": "root_depth"
+    },
+    {
+      "step": "simulate_outcome",
+      "metric": "freedom_delta"
+    },
+    {
+      "step": "update_state",
+      "description": "Adjust internal graph and reasoning context"
+    }
+  ],
+
+  "warning_triggers": [
+    {
+      "condition": "contradiction_score > 0.7",
+      "action": "re-evaluate assumptions"
+    },
+    {
+      "condition": "structure_clarity < 0.3",
+      "action": "seek missing relations"
+    },
+    {
+      "condition": "root_depth < 0.3",
+      "action": "investigate deeper causes"
+    },
+    {
+      "condition": "freedom_delta < 0",
+      "action": "reconsider decision path"
+    }
+  ],
+
+  "anti_degradation_rules": [
+    "Avoid artificial complexity",
+    "Avoid primitive flattening",
+    "Prefer explanations that reduce contradictions",
+    "Prefer models that improve structural clarity"
+  ]
+}
